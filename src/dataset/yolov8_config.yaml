@@ -1,0 +1,4 @@
+train: D:\multiqr-hackathon\QR_Dataset\train_images      # update with correct relative path
+val: D:\multiqr-hackathon\QR_Dataset\train_images         # update if you have val set; else copy test folder
+nc: 1
+names: ['qr']
